@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-26T22:41:00.757015+00:00",
+  "network": {
+    "slot": 486366931,
+    "block_height": 464366670,
+    "epoch": 1125,
+    "epoch_progress_percent": 84.94,
+    "tps": 2035.73,
+    "non_vote_tps": 2035.73,
+    "vote_tps": 0.0,
+    "slots_per_second": 4.6133,
+    "slot_time_ms": 216.76,
+    "total_supply_sol": 639917623.12,
+    "circulating_supply_sol": 596636816.26
+  },
+  "validators": {
+    "active": 637,
+    "delinquent": 6081,
+    "total": 6718,
+    "active_stake_sol": 416514840.82,
+    "delinquent_stake_sol": 284707.34,
+    "delinquent_stake_percent": 0.0683,
+    "top_10_stake_percent": 25.13,
+    "top_25_stake_percent": 40.68,
+    "top_50_stake_percent": 56.56,
+    "average_commission_percent": 13.77,
+    "median_commission_percent": 5.0
+  },
+  "economics": {
+    "sol_price_usd": 59.8,
+    "tvl_usd": 4097101325.03,
+    "stablecoin_market_cap_usd": 12647043589.29,
+    "dex_volume_24h_usd": 1245638499.48,
+    "dex_volume_7d_usd": 8024848452.56,
+    "app_fees_24h_usd": 4576183.7,
+    "app_revenue_24h_usd": 2050833.96
+  }
+}
