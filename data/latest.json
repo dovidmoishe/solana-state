@@ -1,42 +1,42 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T19:55:59.344525+00:00",
+    "generated_at": "2026-12-27T23:29:51.362332+00:00",
     "network": "mainnet-beta",
     "version": "0.3.0",
-    "collection_duration_seconds": 13.41,
+    "collection_duration_seconds": 10.82,
     "history": {
       "window_hours": 48,
       "samples_available": 9,
-      "oldest_observation": "2026-12-25T21:13:48.479002+00:00",
-      "newest_observation": "2026-12-27T15:19:46.016902+00:00"
+      "oldest_observation": "2026-12-26T01:14:22.282511+00:00",
+      "newest_observation": "2026-12-27T19:55:59.344525+00:00"
     }
   },
   "network": {
-    "slot": 486720986,
-    "block_height": 464720208,
+    "slot": 486780336,
+    "block_height": 464779538,
     "epoch": {
       "epoch": 1126,
-      "slot_index": 288987,
+      "slot_index": 348337,
       "slots_in_epoch": 432000,
-      "slots_remaining": 143013,
-      "progress_percent": 66.9
+      "slots_remaining": 83663,
+      "progress_percent": 80.63
     },
     "performance": {
-      "tps": 1932.63,
-      "non_vote_tps": 1932.63,
+      "tps": 2101.76,
+      "non_vote_tps": 2101.76,
       "vote_tps": 0.0,
-      "slots_per_second": 4.6433,
-      "slot_time_ms": 215.36,
+      "slots_per_second": 4.6267,
+      "slot_time_ms": 216.14,
       "sample_period_seconds": 300,
-      "transactions_sampled": 579789
+      "transactions_sampled": 630529
     },
     "transactions": {
-      "total_since_genesis": 573107189702
+      "total_since_genesis": 573133195952
     },
     "supply": {
-      "total_sol": 639977850.14,
-      "circulating_sol": 596691563.48,
-      "non_circulating_sol": 43286286.66
+      "total_sol": 639977781.26,
+      "circulating_sol": 596691494.25,
+      "non_circulating_sol": 43286287.01
     },
     "rpc_health": "ok",
     "source": {
@@ -73,7 +73,7 @@
         "identity": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
         "activated_stake_sol": 17221211.48,
         "commission_percent": 7,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -81,7 +81,7 @@
         "identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
         "activated_stake_sol": 16295509.83,
         "commission_percent": 0,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -89,7 +89,7 @@
         "identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
         "activated_stake_sol": 11154318.96,
         "commission_percent": 0,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -97,7 +97,7 @@
         "identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
         "activated_stake_sol": 10445422.74,
         "commission_percent": 10,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -105,7 +105,7 @@
         "identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
         "activated_stake_sol": 9884767.57,
         "commission_percent": 0,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -113,7 +113,7 @@
         "identity": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
         "activated_stake_sol": 9065284.67,
         "commission_percent": 7,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -121,7 +121,7 @@
         "identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
         "activated_stake_sol": 8966481.08,
         "commission_percent": 5,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -129,7 +129,7 @@
         "identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
         "activated_stake_sol": 8154256.12,
         "commission_percent": 7,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -137,7 +137,7 @@
         "identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
         "activated_stake_sol": 6950402.84,
         "commission_percent": 0,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       },
       {
@@ -145,7 +145,7 @@
         "identity": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
         "activated_stake_sol": 6600847.72,
         "commission_percent": 5,
-        "last_vote": 486721021,
+        "last_vote": 486780373,
         "epoch_vote_account": true
       }
     ],
@@ -157,16 +157,16 @@
   },
   "economics": {
     "market": {
-      "price_usd": 61.1232,
+      "price_usd": 59.547,
       "symbol": "SOL",
-      "price_timestamp": 1798401308,
+      "price_timestamp": 1798413908,
       "confidence": 0.999
     },
     "defi": {
-      "tvl_usd": 4128654823.54
+      "tvl_usd": 4107685988.34
     },
     "stablecoins": {
-      "market_cap_usd": 12732318811.28,
+      "market_cap_usd": 12731490582.32,
       "timestamp": "1798329600"
     },
     "dex": {
@@ -229,21 +229,21 @@
   "trends": {
     "network": {
       "tps": {
-        "current": 1932.63,
-        "previous": 1789.91,
-        "change_percent": 7.97,
-        "average": 1644.5233,
-        "vs_average_percent": 17.52,
+        "current": 2101.76,
+        "previous": 1932.63,
+        "change_percent": 8.75,
+        "average": 1678.8633,
+        "vs_average_percent": 25.19,
         "minimum": 1299.95,
         "maximum": 2070.84,
         "samples": 9
       },
       "non_vote_tps": {
-        "current": 1932.63,
-        "previous": 1789.9,
-        "change_percent": 7.97,
-        "average": 1644.5222,
-        "vs_average_percent": 17.52,
+        "current": 2101.76,
+        "previous": 1932.63,
+        "change_percent": 8.75,
+        "average": 1678.8622,
+        "vs_average_percent": 25.19,
         "minimum": 1299.95,
         "maximum": 2070.84,
         "samples": 9
@@ -259,23 +259,23 @@
         "samples": 9
       },
       "slots_per_second": {
-        "current": 4.6433,
-        "previous": 4.6933,
-        "change_percent": -1.07,
-        "average": 4.6315,
-        "vs_average_percent": 0.25,
-        "minimum": 4.6,
+        "current": 4.6267,
+        "previous": 4.6433,
+        "change_percent": -0.36,
+        "average": 4.6363,
+        "vs_average_percent": -0.21,
+        "minimum": 4.6133,
         "maximum": 4.6933,
         "samples": 9
       },
       "slot_time_ms": {
-        "current": 215.36,
-        "previous": 213.07,
-        "change_percent": 1.07,
-        "average": 215.92,
-        "vs_average_percent": -0.26,
+        "current": 216.14,
+        "previous": 215.36,
+        "change_percent": 0.36,
+        "average": 215.6944,
+        "vs_average_percent": 0.21,
         "minimum": 213.07,
-        "maximum": 217.39,
+        "maximum": 216.76,
         "samples": 9
       }
     },
@@ -285,8 +285,8 @@
           "current": 638,
           "previous": 638.0,
           "change_percent": 0.0,
-          "average": 636.8889,
-          "vs_average_percent": 0.17,
+          "average": 637.0,
+          "vs_average_percent": 0.16,
           "minimum": 635.0,
           "maximum": 638.0,
           "samples": 9
@@ -295,7 +295,7 @@
           "current": 6082,
           "previous": 6082.0,
           "change_percent": 0.0,
-          "average": 6082.2222,
+          "average": 6082.1111,
           "vs_average_percent": -0.0,
           "minimum": 6080.0,
           "maximum": 6084.0,
@@ -317,8 +317,8 @@
           "current": 0.0574,
           "previous": 0.0574,
           "change_percent": 0.0,
-          "average": 0.174,
-          "vs_average_percent": -67.01,
+          "average": 0.1719,
+          "vs_average_percent": -66.61,
           "minimum": 0.0574,
           "maximum": 0.9464,
           "samples": 9
@@ -329,8 +329,8 @@
           "current": 25.21,
           "previous": 25.21,
           "change_percent": 0.0,
-          "average": 25.18,
-          "vs_average_percent": 0.12,
+          "average": 25.1833,
+          "vs_average_percent": 0.11,
           "minimum": 25.13,
           "maximum": 25.35,
           "samples": 9
@@ -339,8 +339,8 @@
           "current": 40.8,
           "previous": 40.8,
           "change_percent": 0.0,
-          "average": 40.7556,
-          "vs_average_percent": 0.11,
+          "average": 40.7644,
+          "vs_average_percent": 0.09,
           "minimum": 40.68,
           "maximum": 41.04,
           "samples": 9
@@ -349,8 +349,8 @@
           "current": 56.71,
           "previous": 56.71,
           "change_percent": 0.0,
-          "average": 56.65,
-          "vs_average_percent": 0.11,
+          "average": 56.6622,
+          "vs_average_percent": 0.08,
           "minimum": 56.56,
           "maximum": 56.98,
           "samples": 9
@@ -359,51 +359,51 @@
     },
     "economics": {
       "sol_price_usd": {
-        "current": 61.1232,
-        "previous": 60.4531,
-        "change_percent": 1.11,
-        "average": 60.2825,
-        "vs_average_percent": 1.39,
+        "current": 59.547,
+        "previous": 61.1232,
+        "change_percent": -2.58,
+        "average": 60.3075,
+        "vs_average_percent": -1.26,
         "minimum": 59.761,
         "maximum": 61.1572,
         "samples": 9
       },
       "tvl_usd": {
-        "current": 4128654823.54,
-        "previous": 4101099658.91,
-        "change_percent": 0.67,
-        "average": 4096673037.38,
-        "vs_average_percent": 0.78,
+        "current": 4107685988.34,
+        "previous": 4128654823.54,
+        "change_percent": -0.51,
+        "average": 4098492839.1044,
+        "vs_average_percent": 0.22,
         "minimum": 4078229680.45,
         "maximum": 4134391740.08,
         "samples": 9
       },
       "stablecoin_market_cap_usd": {
-        "current": 12732318811.28,
-        "previous": 12731678008.01,
-        "change_percent": 0.01,
-        "average": 12691637189.1878,
-        "vs_average_percent": 0.32,
+        "current": 12731490582.32,
+        "previous": 12732318811.28,
+        "change_percent": -0.01,
+        "average": 12684833224.5333,
+        "vs_average_percent": 0.37,
         "minimum": 12646688628.33,
-        "maximum": 12793554493.17,
+        "maximum": 12732318811.28,
         "samples": 9
       },
       "dex_volume_24h_usd": {
         "current": 908110209.4,
         "previous": 908110209.4,
         "change_percent": 0.0,
-        "average": 1201335229.3744,
-        "vs_average_percent": -24.41,
+        "average": 1145003309.4078,
+        "vs_average_percent": -20.69,
         "minimum": 908110209.4,
-        "maximum": 1415097489.1,
+        "maximum": 1385693794.48,
         "samples": 9
       },
       "dex_volume_7d_usd": {
         "current": 8077772538.24,
         "previous": 8077772538.24,
         "change_percent": 0.0,
-        "average": 7797222817.5567,
-        "vs_average_percent": 3.6,
+        "average": 7828782420.1189,
+        "vs_average_percent": 3.18,
         "minimum": 7353034778.87,
         "maximum": 8077772538.24,
         "samples": 9
@@ -412,20 +412,20 @@
         "current": 5327796.57,
         "previous": 5327796.57,
         "change_percent": 0.0,
-        "average": 4940175.4344,
-        "vs_average_percent": 7.85,
+        "average": 4901222.6167,
+        "vs_average_percent": 8.7,
         "minimum": 4476442.52,
-        "maximum": 5678371.93,
+        "maximum": 5327796.57,
         "samples": 9
       },
       "app_revenue_24h_usd": {
         "current": 2164608.86,
         "previous": 2164608.86,
         "change_percent": 0.0,
-        "average": 2086085.8589,
-        "vs_average_percent": 3.76,
+        "average": 2081157.6844,
+        "vs_average_percent": 4.01,
         "minimum": 1922209.97,
-        "maximum": 2208962.43,
+        "maximum": 2200948.6,
         "samples": 9
       }
     }
@@ -436,10 +436,10 @@
       "label": "DEX volume",
       "severity": "notice",
       "current": 908110209.4,
-      "baseline_average": 1201335229.3744,
-      "change_from_baseline_percent": -24.41,
-      "z_score": -1.74,
-      "message": "DEX volume is 24.41% below its recent baseline."
+      "baseline_average": 1145003309.4078,
+      "change_from_baseline_percent": -20.69,
+      "z_score": -1.37,
+      "message": "DEX volume is 20.69% below its recent baseline."
     }
   ],
   "health": {}
